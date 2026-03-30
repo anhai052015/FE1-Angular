@@ -1,0 +1,24 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+}
+
+thead th {
+  background: #f8f8f8;
+}
+
+p > a {
+  display: inline-block;
+  margin: 0.5rem 0;
+}
+
+button {
+  margin-right: 0.25rem;
+}

@@ -1,0 +1,27 @@
+<div class="product-add-form">
+  <h2>Thêm sản phẩm mới</h2>
+  <form (ngSubmit)="submit()">
+    <div>
+      <label>Tên</label>
+      <input type="text" [(ngModel)]="product.name" name="name" required />
+    </div>
+
+    <div>
+      <label>Mô tả</label>
+      <input type="text" [(ngModel)]="product.description" name="description" />
+    </div>
+
+    <div>
+      <label>Số lượng</label>
+      <input type="number" [(ngModel)]="product.quantity" name="quantity" min="0" />
+    </div>
+
+    <div>
+      <label>Giá</label>
+      <input type="number" [(ngModel)]="product.price" name="price" min="0" />
+    </div>
+
+    <button type="submit">Thêm</button>
+    <button type="button" routerLink="/products">Hủy</button>
+  </form>
+</div>

@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Sản phẩm A",
+      "price": 150,
+      "description": "Balo",
+      "quantity": 15
+    },
+    {
+      "id": 2,
+      "name": "Sản phẩm B",
+      "price": 150,
+      "description": "Balo",
+      "quantity": 15
+    },
+    {
+      "id": 3,
+      "name": "Sản phẩm C",
+      "price": 150,
+      "description": "Balo",
+      "quantity": 15
+    },
+    {
+      "id": 4,
+      "name": "Sản phẩm D",
+      "price": 300,
+      "description": "Tai nghe",
+      "quantity": 8
+    },
+    {
+      "name": "Nguyen Hai An",
+      "price": 11111,
+      "description": "sieudeptrai",
+      "quantity": 2,
+      "id": 5
+    }
+  ]
+}
